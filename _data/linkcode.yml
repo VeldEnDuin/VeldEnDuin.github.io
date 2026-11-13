@@ -295,10 +295,10 @@ te_koop:
   fr: /fr/hebergement/a-vendre.html
   de: /de/uebernachten/zu-kaufen.html
   en: /en/accomodation/for-sale.html
-# d_22:
-#   nl: /nl/overnachten/te-koop/caravanD22.html
-#   fr: /fr/hebergement/a-vendre/caravanD22.html
-#   de: /de/uebernachten/zu-kaufen/caravanD22.html
+b_53:
+  nl: /nl/overnachten/te-koop/chaletB53.html
+  fr: /fr/hebergement/a-vendre/chaletB53.html
+  de: /de/uebernachten/zu-kaufen/chaletB53.html
 
 # [3] menu - voorzieningen
 voorzieningen:
