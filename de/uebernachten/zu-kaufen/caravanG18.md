@@ -1,21 +1,24 @@
 ---
 layout: page
-title: Caravan G 18
+title: Caravan G18
 preview:
-    title: Caravan G 18
+    title: Caravan G18
     list:
-        - "Preis: € 55.000"
+        - "Preis: € 51.000"
         - "type 3"
-        - "Verfügbar: ab September"
+        - "Verfügbar: ab 15. März"
 
 images:
     - /img/overnachten/te-koop/G18/01-G18-buiten.jpg
-    - /img/overnachten/te-koop/G18/02-G18living-keuken1.jpg
-    - /img/overnachten/te-koop/G18/03-G18living-keuken2.jpg
-    - /img/overnachten/te-koop/G18/04-G18living-keuken3.jpg
-    - /img/overnachten/te-koop/G18/05-G18slaapkamer1.jpg
-    - /img/overnachten/te-koop/G18/06-G18living-slaapkamer2.jpg
-    - /img/overnachten/te-koop/G18/07-G18badkamer.jpg
+    - /img/overnachten/te-koop/G18/02-G18-living.jpg
+    - /img/overnachten/te-koop/G18/03-G18-living-keuken.jpg
+    - /img/overnachten/te-koop/G18/04-G18-eetkamer.jpg
+    - /img/overnachten/te-koop/G18/05-G18-keuken.jpg
+    - /img/overnachten/te-koop/G18/06-G18badkamer.jpg
+    - /img/overnachten/te-koop/G18/07-G18-douche.jpg
+    - /img/overnachten/te-koop/G18/08-G18-SK1.jpg
+    - /img/overnachten/te-koop/G18/09-G18-SK2.jpg
+    - /img/overnachten/te-koop/G18/10-G18-terras.jpg
 
 insert:
     - page-images-top
@@ -24,9 +27,9 @@ insert:
 
 {% include links.md %}
 
-## Infofiche
+## Infoformular
 
-CARAVAN G 18                | INFO        |
+CARAVAN G18                 | INFO        |
 :---------------------------|:------------|
 Marke                       |Ideal
 Typ                         |Victory Echo 33x12/2
@@ -36,8 +39,8 @@ Caravan unten fertiggestellt|ja
 Schubladen unter caravan    |ja
 Terrasse                    |ja
 Anzahl Schlafzimmer         |2
-Verteilung von Betten       |1x Doppelbett + 2x Einzelbette
+Verteilung von Betten       |1 Doppelbett + 2 Einzelbetten
 Fenster                     |Doppelverglasung
 Heizung                     |Zentralheizung
-Hausrat                     |inbegriffen ausser TV und Doppelbettdecke
-Standgebühr 2024            |inbegriffen
+Hausrat                     |alles außer einigen Zubehörteilen (auf Anfrage)
+Standgebühr 2027            |pro rata

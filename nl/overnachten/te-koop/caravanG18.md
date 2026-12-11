@@ -1,21 +1,24 @@
 ---
 layout: page
-title: Caravan G 18
+title: Caravan G18
 preview:
-    title: Caravan G 18
+    title: Caravan G18
     list:
-        - "prijs: € 55.000"
+        - "prijs: € 51.000"
         - "type 3"
-        - "beschikbaar: vanaf september"
+        - "beschikbaar: vanaf 15/3"
 
 images:
     - /img/overnachten/te-koop/G18/01-G18-buiten.jpg
-    - /img/overnachten/te-koop/G18/02-G18living-keuken1.jpg
-    - /img/overnachten/te-koop/G18/03-G18living-keuken2.jpg
-    - /img/overnachten/te-koop/G18/04-G18living-keuken3.jpg
-    - /img/overnachten/te-koop/G18/05-G18slaapkamer1.jpg
-    - /img/overnachten/te-koop/G18/06-G18living-slaapkamer2.jpg
-    - /img/overnachten/te-koop/G18/07-G18badkamer.jpg
+    - /img/overnachten/te-koop/G18/02-G18-living.jpg
+    - /img/overnachten/te-koop/G18/03-G18-living-keuken.jpg
+    - /img/overnachten/te-koop/G18/04-G18-eetkamer.jpg
+    - /img/overnachten/te-koop/G18/05-G18-keuken.jpg
+    - /img/overnachten/te-koop/G18/06-G18badkamer.jpg
+    - /img/overnachten/te-koop/G18/07-G18-douche.jpg
+    - /img/overnachten/te-koop/G18/08-G18-SK1.jpg
+    - /img/overnachten/te-koop/G18/09-G18-SK2.jpg
+    - /img/overnachten/te-koop/G18/10-G18-terras.jpg
 
 insert:
     - page-images-top
@@ -24,11 +27,9 @@ insert:
 
 {% include links.md %}
 
-
-
 ## Infofiche
 
-CARAVAN G 18                | INFO        |
+CARAVAN G18                 | INFO        |
 :---------------------------|:------------|
 Merk                        |Ideal
 Type                        |Victory Echo 33x12/2
@@ -38,8 +39,8 @@ Caravan onderaan afgemaakt? |ja
 Lades onder caravan         |ja
 Terras                      |ja
 Aantal slaapkamers          |2
-Verdeling bedden            |1x dubbelbed + enkele bedden
+Verdeling bedden            |1 dubbelbed + 2 enkele bedden
 Ramen                       |dubbel glas
 Soort verwarming            |centrale verwarming
-Inboedel caravan            |inbegrepen excl tv en dubbel donsdeken
-Standplaatsvergoeding 2024  |inbegrepen
+Inboedel caravan            |alles muv aantal toebehoren (opvraagbaar)
+Standplaatsvergoeding 2027  |pro rata

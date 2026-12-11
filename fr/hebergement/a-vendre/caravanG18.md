@@ -1,21 +1,24 @@
 ---
 layout: page
-title: Caravane G 18
+title: Caravane G18
 preview:
-    title: Caravane G 18
+    title: Caravane G18
     list:
-        - "prix: € 55.000"
+        - "prix: € 51.000"
         - "type 3"
-        - "disponible: à partir de septembre"
+        - "disponible: à partir de 15/3"
 
 images:
     - /img/overnachten/te-koop/G18/01-G18-buiten.jpg
-    - /img/overnachten/te-koop/G18/02-G18living-keuken1.jpg
-    - /img/overnachten/te-koop/G18/03-G18living-keuken2.jpg
-    - /img/overnachten/te-koop/G18/04-G18living-keuken3.jpg
-    - /img/overnachten/te-koop/G18/05-G18slaapkamer1.jpg
-    - /img/overnachten/te-koop/G18/06-G18living-slaapkamer2.jpg
-    - /img/overnachten/te-koop/G18/07-G18badkamer.jpg
+    - /img/overnachten/te-koop/G18/02-G18-living.jpg
+    - /img/overnachten/te-koop/G18/03-G18-living-keuken.jpg
+    - /img/overnachten/te-koop/G18/04-G18-eetkamer.jpg
+    - /img/overnachten/te-koop/G18/05-G18-keuken.jpg
+    - /img/overnachten/te-koop/G18/06-G18badkamer.jpg
+    - /img/overnachten/te-koop/G18/07-G18-douche.jpg
+    - /img/overnachten/te-koop/G18/08-G18-SK1.jpg
+    - /img/overnachten/te-koop/G18/09-G18-SK2.jpg
+    - /img/overnachten/te-koop/G18/10-G18-terras.jpg
 
 insert:
     - page-images-top
@@ -24,10 +27,9 @@ insert:
 
 {% include links.md %}
 
-
 ## Fiche info
 
-CARAVANE G 18               | INFO        |
+CARAVANE G18                | INFO        |
 :---------------------------|:------------|
 Marque                      |Ideal
 Type                        |Victory Echo 33x12/2
@@ -37,8 +39,8 @@ Dessous de caravane fini    |oui
 Tiroirs sous caravane       |oui
 Terrasse                    |oui
 Nombre de chambres à coucher|2
-Distribution des lits       |1x lit double + 2x lits simples
+Distribution des lits       |1 lit double + 2 lits simples
 Fenêtres                    |double vitrage
 Chauffage                   |chauffage central
-Mobilier de caravane        |inclus sauf tv et couette double
-Indemnité de résidence 2024 |inclus
+Mobilier de caravane        |tout excepté quelques accessoires (sur demande)
+Indemnité de résidence 2027 |pro rata
