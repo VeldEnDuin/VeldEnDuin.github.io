@@ -5,7 +5,7 @@ description: komfortable Wohnung direkt neben dem Campingplatz
 preview:
     title: Appartement Comfort 4+
     button:
-        price: 160
+        price: 182
         for: 2 Nächte
     list:
         - "4-5 Personen"
@@ -83,10 +83,10 @@ Bettwäsche und Handtücher können ebenfalls gemietet werden.
 
 EXTRA               | PREIS
 :-------------------|:-----------|
-Betttuchpaket       | € 12,70 / Bett
-Handtuchpaket       | € 6,90 / Paket (1 grosses und 1 kleines Handtuch)
-Kinderbett           | € 2,10 / Nacht
-Kinderstuhl         | € 2,10 / Nacht
+Betttuchpaket       | € 13 / Bett
+Handtuchpaket       | € 7,50 / Paket (1 grosses und 1 kleines Handtuch)
+Kinderbett           | € 2,50 / Nacht
+Kinderstuhl         | € 2,50 / Nacht
 Parkplatz extra Auto  | € 4 / angefangenem Tag
 
 

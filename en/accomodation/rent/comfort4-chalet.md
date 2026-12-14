@@ -5,7 +5,7 @@ description: comfortable 4-person chalet near the playground
 preview:
     title: Chalet comfort 4
     button:
-        price: 148
+        price: 166
         for: 2 nights
     list:
         - "4 persons"
@@ -78,13 +78,13 @@ Sheet sets and towels can also be rented.
 
 EXTRA SERVICE               | PRICE
 :-------------------|:-----------|
-dogs               | € 5,30 / night - max 2
-bed linen        | € 12,70 / bed
-towel package       | € 6,90 / package (1 large and 1 small towel)
-baby cot          | € 2,10 / night
-baby chair         | € 2,10 / night
+dogs               | € 5,50 / night - max 2
+bed linen        | € 13 / bed
+towel package       | € 7,50 / package (1 large and 1 small towel)
+baby cot          | € 2,50 / night
+baby chair         | € 2,50 / night
 parking place extra car  | € 4 / started day
-[bicycle shed][fietsberging.en]| € 2,10 / bike / night
+[bicycle shed][fietsberging.en]| € 2,50 / bike / night
 
 
 ## Plan campsite

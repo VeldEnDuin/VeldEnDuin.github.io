@@ -5,7 +5,7 @@ description: 2 emplacements de tente charmants
 preview:
     title: Emplacement Tente
     button:
-        price: 18.5
+        price: 21
         for: par nuit
     list:
         - "emplacement max 4 personnes"

@@ -5,7 +5,7 @@ description: ruime en verharde percelen voor campers of trekcaravans
 preview:
     title: Kampeerplaats comfort <8,5m
     button:
-        price: 22
+        price: 25
         for: per nacht
     list:
         - "mobilhomes trekcaravans max 8,5 m"

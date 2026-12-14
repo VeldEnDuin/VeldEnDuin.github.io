@@ -5,7 +5,7 @@ description: emplacements spacieux et pavés pour les campeurs
 preview:
     title: Emplacement camping confort <8,5m
     button:
-        price: 22
+        price: 25
         for: par nuit
     list:
         - "mobilhomes / caravanes max 8,5m"

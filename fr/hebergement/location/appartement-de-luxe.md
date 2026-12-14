@@ -5,7 +5,7 @@ description: détendez-vous dans ces luxueux appartements
 preview:
     title: Appartement de luxe
     button:
-        price: 180
+        price: 196
         for: 2 nuits
     list:
         - "5-6 personnes"
@@ -86,12 +86,12 @@ Des draps et des serviettes peuvent également être loués.
 
 SUPPLÉMENTS               | PRIX
 :-------------------|:-----------|
-draps               | € 12,70 / lit
-paquet de serviettes| € 6,90 / paquet (1 grande et 1 petite serviette)
-lit d'enfant        | € 2,10 / nuit
-chaise haute        | € 2,10 / nuit
+draps               | € 13 / lit
+paquet de serviettes| € 7,50 / paquet (1 grande et 1 petite serviette)
+lit d'enfant        | € 2,50 / nuit
+chaise haute        | € 2,50 / nuit
 parking voiture supplémentaire  | € 4 / jour entamé
-[emplacement vélo][fietsberging.fr]| € 2,10 / vélo / nuit
+[emplacement vélo][fietsberging.fr]| € 2,50 / vélo / nuit
 
 
 ## Plan du camping

@@ -5,7 +5,7 @@ description: comfortabel appartement net naast de camping
 preview:
     title: Appartement Comfort 4+
     button:
-        price: 160
+        price: 182
         for: 2 nachten
     list:
         - "4-5 personen"
@@ -79,10 +79,10 @@ Lakenpakketten en handdoeken kunt u ook huren.
 
 EXTRA               | PRIJS
 :-------------------|:-----------|   
-lakenpakket         | € 12,70 / bed
-handdoekenpakket    | € 6,90 / pakket (1 grote en 1 kleine handdoek)
-kinderbed           | € 2,10 / nacht
-kinderstoel         | € 2,10 / nacht
+lakenpakket         | € 13 / bed
+handdoekenpakket    | € 7,50 / pakket (1 grote en 1 kleine handdoek)
+kinderbed           | € 2,50 / nacht
+kinderstoel         | € 2,50 / nacht
 parking extra auto  | € 4 / begonnen dag
 
 

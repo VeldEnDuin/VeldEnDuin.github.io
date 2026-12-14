@@ -5,7 +5,7 @@ description: appartement confortable juste à côté du camping
 preview:
     title: Appartement Confort 4+
     button:
-        price: 160
+        price: 182
         for: 2 nuits
     list:
         - "4-5 personnes"
@@ -79,10 +79,10 @@ Des draps et des serviettes peuvent également être loués.
 
 SUPPLÉMENTS         | PRIX
 :-------------------|:-----------|
-draps               | € 12,70 / lit
-paquet de serviettes| € 6,90 / paquet (1 grande et 1 petite serviette)
-lit d'enfant        | € 2,10 / nuit
-chaise haute        | € 2,10 / nuit
+draps               | € 13 / lit
+paquet de serviettes| € 7,50 / paquet (1 grande et 1 petite serviette)
+lit d'enfant        | € 2,50 / nuit
+chaise haute        | € 2,50 / nuit
 parking voiture supplémentaire  | € 4 / jour entamé
 
 

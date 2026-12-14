@@ -5,7 +5,7 @@ description: tiny house met alle comfort
 preview:
     title: Caravan Comfort 2
     button:
-        price: 129
+        price: 142
         for: 2 nachten
     list:
         - "2 personen"
@@ -74,13 +74,13 @@ Lakenpakketten en handdoeken kunt u ook huren.
 
 EXTRA               | PRIJS
 :-------------------|:-----------|
-hond                | € 5,30 / nacht - max 1
-lakenpakket         | € 12,70 / bed
-handdoekenpakket    | € 6,90 / pakket (1 grote en 1 kleine handdoek)
-kinderbed           | € 2,10 / nacht
-kinderstoel         | € 2,10 / nacht
+hond                | € 5,50 / nacht - max 1
+lakenpakket         | € 13 / bed
+handdoekenpakket    | € 7,50 / pakket (1 grote en 1 kleine handdoek)
+kinderbed           | € 2,50 / nacht
+kinderstoel         | € 2,50 / nacht
 parking extra auto  | € 4 / begonnen dag
-[plaats fietsberging][fietsberging.nl]| € 2,10 / fiets / nacht
+[plaats fietsberging][fietsberging.nl]| € 2,50 / fiets / nacht
 
 
 ## Plan camping

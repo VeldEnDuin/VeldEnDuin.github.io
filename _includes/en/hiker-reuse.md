@@ -11,6 +11,6 @@
 EXTRA             | PRICE
 :------------------|:-----------|
 shower coin       | € 1,5 / coin
-dog              | € 2 / night - max 2
+dog              | € 2,50 / night - max 2
 parking place extra car | € 4 / started day
-[bicycle shed][fietsberging.en]| € 2 / bike / night
+[bicycle shed][fietsberging.en]| € 2,50 / bike / night

@@ -10,6 +10,6 @@
 EXTRA             | PRIJS
 :------------------|:-----------|
 douchejeton       | € 1,5 / jeton
-hond              | € 2 / nacht - max 2
+hond              | € 2,50 / nacht - max 2
 parking extra auto| € 4 / begonnen dag
-[plaats fietsberging][fietsberging.nl]| € 2 / fiets / nacht
+[plaats fietsberging][fietsberging.nl]| € 2,50 / fiets / nacht

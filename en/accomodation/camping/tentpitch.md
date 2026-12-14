@@ -5,7 +5,7 @@ description: 2 charming tent pitches
 preview:
     title: Tent pitch
     button:
-        price: 18.5
+        price: 21
         for: per night     
     list:
         - "tent site max 4 persons"

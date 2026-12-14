@@ -5,7 +5,7 @@ description: 2 charmante tentplaatsen
 preview:
     title: Tentplaats
     button:
-        price: 18.5
+        price: 21
         for: per nacht
     list:
         - "tentplaats max 4 personen"

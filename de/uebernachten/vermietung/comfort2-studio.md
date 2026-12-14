@@ -5,7 +5,7 @@ description: Residenz mit geschlossener und nach Süden ausgerichteter Terrasse
 preview:
     title: Studio Comfort 2
     button:
-        price: 129
+        price: 142
         for: 2 Nächte
     list:
         - "Gemütlichkeit für 2"
@@ -78,12 +78,12 @@ Bettwäsche und Handtücher können ebenfalls gemietet werden.
 
 EXTRA               | PREIS
 :-------------------|:-----------|
-Betttuchpaket       | € 12,70 / Bett
-Handtuchpaket       | € 6,90 / Paket (1 grosses und 1 kleines Handtuch)
-Kinderbett           | € 2,10 / Nacht
-Kinderstuhl         | € 2,10 / Nacht
+Betttuchpaket       | € 13 / Bett
+Handtuchpaket       | € 7,50 / Paket (1 grosses und 1 kleines Handtuch)
+Kinderbett           | € 2,50 / Nacht
+Kinderstuhl         | € 2,50 / Nacht
 Parkplatz extra Auto  | € 4 / angefangenem Tag
-[Platz im Fahrradunterstand][fietsberging.de]| € 2,10 / Rad / Nacht
+[Platz im Fahrradunterstand][fietsberging.de]| € 2,50 / Rad / Nacht
 
 
 ## Plan Campingplatz

@@ -1,10 +1,7 @@
 <!-- wordt toegevoegd aan praktische info per type
 -->
 
-## Happy Trip
+## Sorglos und günstig mit Train+ Experience
 
-Sie reisen gerne entspannt, nachhaltig und günstig?
-Dann kommen Sie mit dem Zug und reisen Sie von jedem belgischen Bahnhof für € 14 hin und
-zurück. Wenn Sie über die Happy Trip-Website buchen, erhalten Sie automatisch die Rabattcodes.
-Wenn Sie direkt bei uns gebucht haben, können wir Ihnen die Rabattcodes zur Verfügung stellen,
-um Ihre Bahntickets zu bestellen. Mailen Sie uns, wenn Sie davon Gebrauch machen möchten.
+Buchen Sie direkt bei uns? Dann schenken wir Ihnen 1 Monat Train+ gratis.
+So reisen Sie nicht nur nachhaltig und entspannt zu uns, sondern auch besonders günstig. Geben Sie uns einfach Bescheid, wenn Sie mit dem Zug anreisen, dann senden wir Ihnen umgehend die persönlichen Rabattcodes zu!

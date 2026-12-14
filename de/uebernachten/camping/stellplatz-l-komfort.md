@@ -5,7 +5,7 @@ description: geräumige und gepflasterte Stellplätze für Camper
 preview:
     title: Komfort-Stellplatz <8,5m
     button:
-        price: 22
+        price: 25
         for: pro Nacht
     list:
         - "Camper max 8,5m"

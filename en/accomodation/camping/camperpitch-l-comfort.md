@@ -5,7 +5,7 @@ description: spacious and paved pitches for campers
 preview:
     title: comfort camping pitch <8.5 m
     button:
-        price: 22
+        price: 25
         for: per night
     list:
         - "mobilhomes max 8,5 m"

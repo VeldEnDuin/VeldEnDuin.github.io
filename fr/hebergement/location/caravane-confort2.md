@@ -5,7 +5,7 @@ description: petite maison avec tout le confort
 preview:
     title: Caravane Confort 2
     button:
-        price: 129
+        price: 142
         for: 2 nuits
     list:
         - "2 personnes"
@@ -73,13 +73,13 @@ Des draps et des serviettes peuvent également être loués.
 
 SUPPLÉMENTS               | PRIX
 :-------------------|:-----------|
-chien               | € 5,30 / nuit - max 1
-draps               | € 12,70
-paquet de serviettes| € 6,90 / paquet (1 grande et 1 petite serviette)
-lit d'enfant        | € 2,10 / nuit
-chaise haute        | € 2,10 / nuit
+chien               | € 5,50 / nuit - max 1
+draps               | € 13
+paquet de serviettes| € 7,50 / paquet (1 grande et 1 petite serviette)
+lit d'enfant        | € 2,50 / nuit
+chaise haute        | € 2,50 / nuit
 parking voiture supplémentaire  | € 4 / jour entamé
-[emplacement vélo][fietsberging.fr]| € 2,10 / vélo / nuit
+[emplacement vélo][fietsberging.fr]| € 2,50 / vélo / nuit
 
 
 ## Plan du camping

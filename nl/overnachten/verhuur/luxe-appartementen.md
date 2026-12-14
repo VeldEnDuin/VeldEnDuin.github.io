@@ -6,7 +6,7 @@ description: zalig ontspannen in deze luxueuze appartementen
 preview:
     title: Luxe Appartement
     button:
-        price: 180
+        price: 196
         for: 2 nachten
     list:
         - "5-6 personen"
@@ -88,12 +88,12 @@ Lakenpakketten en handdoeken kunt u ook huren.
 
 EXTRA               | PRIJS
 :-------------------|:-----------|        
-lakenpakket         | € 12,70 / bed
-handdoekenpakket    | € 6,90 / pakket (1 grote en 1 kleine handdoek)
-kinderbed           | € 2,10 / nacht
-kinderstoel         | € 2,10 / nacht
+lakenpakket         | € 13 / bed
+handdoekenpakket    | € 7,50 / pakket (1 grote en 1 kleine handdoek)
+kinderbed           | € 2,50 / nacht
+kinderstoel         | € 2,50 / nacht
 parking extra auto  | € 4 / begonnen dag
-[plaats fietsberging][fietsberging.nl]| € 2,10 / fiets / nacht
+[plaats fietsberging][fietsberging.nl]| € 2,50 / fiets / nacht
 
 
 ## Plan camping

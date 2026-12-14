@@ -5,7 +5,7 @@ description: confortable chalet 4 personnes à proximité de l'aire de jeux
 preview:
     title: Chalet confort 4
     button:
-        price: 148
+        price: 166
         for: 2 nuits
     list:
         - "4 personnes"
@@ -79,13 +79,13 @@ Des draps et des serviettes peuvent également être loués.
 
 SUPPLÉMENTS               | PRIX
 :-------------------|:-----------|
-chien               | € 5,30 / nuit - max 2
-draps               | € 12,70 / lit
-paquet de serviettes| € 6,90 / paquet (1 grande et 1 petite serviette)
-lit d'enfant        | € 2,10 / nuit
-chaise haute        | € 2,10 / nuit
+chien               | € 5,50 / nuit - max 2
+draps               | € 13 / lit
+paquet de serviettes| € 7,50 / paquet (1 grande et 1 petite serviette)
+lit d'enfant        | € 2,50 / nuit
+chaise haute        | € 2,50 / nuit
 parking voiture supplémentaire  | € 4 / jour entamé
-[emplacement vélo][fietsberging.fr]| € 2,10 / vélo / nuit
+[emplacement vélo][fietsberging.fr]| € 2,50 / vélo / nuit
 
 
 ## Plan du camping

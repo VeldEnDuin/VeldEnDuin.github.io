@@ -5,7 +5,7 @@ description: 2 charmante Zeltplätze
 preview:
     title: Zeltplatz
     button:
-        price: 18.5
+        price: 21
         for: pro Nacht
     list:
         - "Zeltplatz max 4 Personen"

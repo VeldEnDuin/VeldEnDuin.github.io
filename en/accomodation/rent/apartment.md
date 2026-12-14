@@ -5,7 +5,7 @@ description: comfortable apartment just next to the campsite
 preview:
     title: Apartment Comfort 4+
     button:
-        price: 160
+        price: 182
         for: 2 nights
     list:
         - "4-5 persons"
@@ -81,10 +81,10 @@ Sheet sets and towels can also be rented.
 
 EXTRA SERVICE               | PRICE
 :-------------------|:-----------|
-bed linen           | € 12,70 / bed
-towel package       | € 6,90 / package (1 large and 1 small towel)
-baby cot          | € 2,10 / night
-baby chair         | € 2,10 / night
+bed linen           | € 13 / bed
+towel package       | € 7,50 / package (1 large and 1 small towel)
+baby cot          | € 2,50 / night
+baby chair         | € 2,50 / night
 parking place extra car  | € 4 / started day
 
 

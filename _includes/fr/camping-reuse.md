@@ -10,6 +10,6 @@
 SUPPLÉMENTS           | PRIX
 :------------------|:-----------|
 jeton douche       | € 1,5 / jeton
-chien          | € 2 / nuit - max 2
+chien          | € 2,50 / nuit - max 2
 parking voiture supplémentaire | € 4 / jour entamé
-[emplacement vélo][fietsberging.fr]| € 2 / vélo / nuit
+[emplacement vélo][fietsberging.fr]| € 2,50 / vélo / nuit
