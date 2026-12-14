@@ -6,7 +6,7 @@ preview:
     list:
         - "prijs: € 51.000"
         - "type 3"
-        - "beschikbaar: vanaf 15/3"
+        - "beschikbaar: direct"
 
 images:
     - /img/overnachten/te-koop/G18/01-G18-buiten.jpg

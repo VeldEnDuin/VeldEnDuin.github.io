@@ -6,7 +6,7 @@ preview:
     list:
         - "prix: € 51.000"
         - "type 3"
-        - "disponible: à partir de 15/3"
+        - "disponible: tout de suite"
 
 images:
     - /img/overnachten/te-koop/G18/01-G18-buiten.jpg

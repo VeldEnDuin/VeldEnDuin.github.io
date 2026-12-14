@@ -6,7 +6,7 @@ preview:
     list:
         - "Preis: € 51.000"
         - "type 3"
-        - "Verfügbar: ab 15. März"
+        - "Verfügbar: ab sofort"
 
 images:
     - /img/overnachten/te-koop/G18/01-G18-buiten.jpg
