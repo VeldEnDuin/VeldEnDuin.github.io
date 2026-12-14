@@ -5,7 +5,7 @@ description: plots where caravans can stand up to 12 meters
 preview:
     title: Type 3
     button:
-        price: 3307
+        price: 3410
         for: per year
     list:
         - "average surface: 170 m²"
@@ -42,20 +42,20 @@ A caravan up to 12 meters can be placed on our type 3 plots. These spacious plot
 - grass maintenance by Veld & Duin
 
 
-## Prices 2026
+## Prices 2027
 
 TYPE 3                |PRICE           |
 :--------------------:|:--------------:|
-stand price per year  | € 3307        
-municipal taxes       | € 574,56
-contribution for household refuse<br>incl. 25 bags<br> | € 132
+stand price per year  | € 3410        
+municipal taxes       | € 591,36
+contribution for household refuse<br>incl. 25 bags<br> | € 135
 [fire insurance][pdf_brandverzekering.en]     |depending on <br>the worth of the caravan
 
 CONSUMPTION ⑴        |PRICE          |
 :--------------------:|:-------------:|
-electricity           | € 0,73 / kW        
-water                 | € 9,50 / m³  
-gas                   | € 9,82 / m³       
-counter               | € 30,64 / counter
+electricity           | € 0,72 / kW        
+water                 | € 10,00 / m³  
+gas                   | € 9,50 / m³       
+counter               | € 30 / counter
 
 ⑴ price subject to changing energy charges

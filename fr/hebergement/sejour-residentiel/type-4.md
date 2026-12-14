@@ -5,7 +5,7 @@ description: parcelles très spacieuses situées autour d'une pièce d'eau
 preview:
     title: Type 4
     button:
-        price: 3857
+        price: 3975
         for: par an
     list:
         - "surface moyenne : 190 m²"
@@ -40,20 +40,20 @@ Vous cherchez un grand emplacement avec vue sur la pièce d’eau au centre du c
 - entretien du gazon par Veld & Duin
 
 
-## Prix 2026
+## Prix 2027
 
 TYPE 4                |PRIX           |
 :--------------------:|:--------------:|
-indemnité de résidence par an |€ 3857         
-taxe communale                |€ 574,56
-déchets ménagers<br>incl 25 sacs poubelles<br> | € 132   
+indemnité de résidence par an |€ 3975         
+taxe communale                |€ 591,36
+déchets ménagers<br>incl 25 sacs poubelles<br> | € 135   
 [assurance incendie][pdf_brandverzekering.fr]     |selon la<br>valeur de la caravane
 
 CONSOMMATION ⑴        |PRIX        |
 :--------------------:|:-------------:|
-électricité           | € 0,73 / kW        
-eau                   | € 9,50 / m³
-gaz                   | € 9,82 / m³       
-compteur              | € 30,64 / compteur       
+électricité           | € 0,72 / kW        
+eau                   | € 10,00 / m³
+gaz                   | € 9,50 / m³       
+compteur              | € 30 / compteur       
 
 ⑴ prix sous réserve de modifications des prix de l’énergie

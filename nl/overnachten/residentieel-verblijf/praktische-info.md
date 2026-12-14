@@ -19,10 +19,10 @@ icon: info-sign
 
 |         ALLERLEI         | PRIJS                                              |
 | :----------------------: | :------------------------------------------------- |
-|      winterservice       | € 65                                               |
-| slagboomkaart (eenmalig) | € 105,66                                           |
+|      winterservice       | € 70                                               |
+| slagboomkaart (eenmalig) | € 110                                              |
 |    parking extra auto    | € 4 / begonnen dag                                 |
 |       2de parking        | € 125 / jaar                                       |
-|      verhuurkost ⑴       | € 11,62 / nacht / accommodatie <br> € 25,35 / reservatie |
+|      verhuurkost ⑴       | € 12 / nacht / accommodatie <br> € 25 / reservatie |
 
 ⑴ **Verhuurkost:**<br> De (klein)kinderen en (groot)ouders van de eigenaar kunnen gratis blijven slapen. Andere personen of huurders die blijven overnachten moeten aangemeld worden en de verhuurkost betalen.

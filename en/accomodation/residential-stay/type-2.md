@@ -5,7 +5,7 @@ description: spacious and renovated pitches
 preview:
     title: Type 2
     button:
-        price: 2874
+        price: 2960
         for: per year
     list:
         - "average surface: 120 m²"
@@ -47,20 +47,20 @@ Do you secretly dream about a place to settle along the coast? Make this dream c
 - grass maintenance by Veld & Duin
 
 
-## Prices 2026
+## Prices 2027
 
 TYPE 2                |PRICE           |
 :--------------------:|:--------------:|
-stand price per year  | € 2874       
-municipal taxes       | € 574,56
-contribution for household refuge<br>incl. 25 bags<br> | € 132
+stand price per year  | € 2960       
+municipal taxes       | € 591,36
+contribution for household refuge<br>incl. 25 bags<br> | € 135
 [fire insurance][pdf_brandverzekering.en]      |depending on <br>worth of the caravan / chalet
 
 CONSUMPTION ⑴        |PRICE          |
 :--------------------:|:-------------:|
-electricity           | € 0,73 / kW        
-water                 | € 9,50 / m³  
-gas                   | € 9,82 / m³       
-counter               | € 30,64 / counter
+electricity           | € 0,72 / kW        
+water                 | € 10,00 / m³  
+gas                   | € 9,50 / m³       
+counter               | € 30 / counter
 
 ⑴ price subject to changing energy charges

@@ -5,7 +5,7 @@ description: extra ruime percelen gelegen rond een wadi
 preview:
     title: Type 4
     button:
-        price: 3857
+        price: 3975
         for: per jaar
     list:
         - "gemiddelde opp: 190 m²"
@@ -41,20 +41,20 @@ Wenst u graag een extra groot perceel met zicht op de centraal gelegen wadi? Ga 
 - onderhoud gras door Veld & Duin
 
 
-## Prijzen 2026
+## Prijzen 2027
 
 TYPE 4                |PRIJS           |
 :--------------------:|:--------------:|
-standplaatsvergoeding | € 3857           
-gemeentetaks          | € 574,46
-huisvuilbijdrage<br>incl 25 zakken<br> | € 132  
+standplaatsvergoeding | € 3975           
+gemeentetaks          | € 591,36
+huisvuilbijdrage<br>incl 25 zakken<br> | € 135  
 [brandverzekering][pdf_brandverzekering.nl]     |afhankelijk van <br>waarde caravan
 
 VERBRUIK ⑴           |PRIJS          |
 :--------------------:|:-------------:|
-elektriciteit         | € 0,73 / kW        
-water                 | € 9,50 / m³  
-gas                   | € 9,82 / m³       
-tellervergoeding      | € 30,64 / teller
+elektriciteit         | € 0,72 / kW        
+water                 | € 10,00 / m³  
+gas                   | € 9,50 / m³       
+tellervergoeding      | € 30 / teller
 
 ⑴ prijs onder voorbehoud van wijzigende energietarieven

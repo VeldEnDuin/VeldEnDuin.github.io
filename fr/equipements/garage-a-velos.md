@@ -34,7 +34,7 @@ Réservation possible à la réception.
 
 | Formule                 | Tarif |
 |-------------------------|:-----:|
-| emplacement annuel      |€ 60 / vélo   |
+| emplacement annuel      |€ 65 / vélo   |
 | emplacement locataires / campeurs | 2 € / nuit – garantie pour la clé € 25|
 
 

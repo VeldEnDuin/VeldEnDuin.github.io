@@ -20,11 +20,11 @@ icon: info-sign
 
 DIVERSE                       |PREIS           
 :----------------------------:|:---------------
-Winterservice                 |€ 65
-Karte für Schranke (einmalig) |€ 105,66          
+Winterservice                 |€ 70
+Karte für Schranke (einmalig) |€ 110          
 Parkplatz 2. Auto             |€ 4 / angefangenem Tag  
 2. Parkplatz                  |€ 125 / Jahr       
-Mietkosten ⑴                 |€ 11,62 / Nacht / Unterkunft <br> € 25,35 / Reservierung
+Mietkosten ⑴                 |€ 12 / Nacht / Unterkunft <br> € 25 / Reservierung
 
 
 ⑴ **Mietkosten:**<br> (Enkel-)Kinder und (Groß-)Eltern des Eigentümers dürfen kostenlos übernachten. Andere Personen oder Mieter, die über Nacht bleiben, müssen registriert werden und den Mietkost bezahlen.

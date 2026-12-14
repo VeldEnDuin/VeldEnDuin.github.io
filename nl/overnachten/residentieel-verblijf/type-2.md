@@ -5,7 +5,7 @@ description: ruime en vernieuwde plaatsen
 preview:
     title: Type 2
     button:
-        price: 2874
+        price: 2960
         for: per jaar
     list:
         - "gemiddelde opp: 120 m²"
@@ -47,20 +47,20 @@ Een vaste stek aan de kust om steeds opnieuw naar terug te keren, wie droomt daa
 - onderhoud gras door Veld & Duin
 
 
-## Prijzen 2026
+## Prijzen 2027
 
 TYPE 2                |PRIJS           |
 :--------------------:|:--------------:|
-standplaatsvergoeding |€ 2874
-gemeentetaks          |€ 574,56
-huisvuilbijdrage<br>incl 25 zakken<br> | € 132    
+standplaatsvergoeding |€ 2960
+gemeentetaks          |€ 591,36
+huisvuilbijdrage<br>incl 25 zakken<br> | € 135    
 [brandverzekering][pdf_brandverzekering.nl]      |afhankelijk van <br>waarde caravan / chalet
 
 VERBRUIK ⑴           |PRIJS          |
 :--------------------:|:-------------:|
-elektriciteit         | € 0,73 / kW        
-water                 | € 9,50 / m³  
-gas                   | € 9,82 / m³       
-tellervergoeding      | € 30,64 / teller
+elektriciteit         | € 0,72 / kW        
+water                 | € 10,00 / m³  
+gas                   | € 9,50 / m³       
+tellervergoeding      | € 30 / teller
 
 ⑴ prijs onder voorbehoud van wijzigende energietarieven

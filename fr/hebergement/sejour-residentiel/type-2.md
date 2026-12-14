@@ -5,7 +5,7 @@ description: emplacements spacieux et rénovés
 preview:
     title: Type 2
     button:
-        price: 2874
+        price: 2960
         for: per an
     list:
         - "surface moyenne : 120 m²"
@@ -46,20 +46,20 @@ Qui n’a jamais rêvé d’un pied-à-terre à la mer pour s’y rendre dès qu
 - entretien du gazon par Veld & Duin
 
 
-## Prix 2026
+## Prix 2027
 
 TYPE 2                |PRIX           |
 :--------------------:|:--------------:|
-indemnité de résidence par an |€ 2874
-taxe communale                |€ 574,56
-déchets ménagers<br>incl 25 sacs poubelles<br> | € 132
+indemnité de résidence par an |€ 2960
+taxe communale                |€ 591,36
+déchets ménagers<br>incl 25 sacs poubelles<br> | € 135
 [assurance incendie][pdf_brandverzekering.fr]     |selon la<br>valeur de la caravane / chalet
 
 CONSOMMATION ⑴        |PRIX        |
 :--------------------:|:-------------:|
-électricité           | € 0,73 / kW        
-eau                   | € 9,50 / m³
-gaz                   | € 9,82 / m³       
-compteur              | € 30,64 / compteur  
+électricité           | € 0,72 / kW        
+eau                   | € 10,00 / m³
+gaz                   | € 9,50 / m³       
+compteur              | € 30 / compteur  
 
 ⑴ prix sous réserve de modifications des prix de l’énergie

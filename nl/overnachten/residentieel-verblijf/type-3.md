@@ -5,7 +5,7 @@ description: percelen waar caravans tot 12 meter kunnen staan
 preview:
     title: Type 3
     button:
-        price: 3307
+        price: 3410
         for: per jaar
     list:
         - "gemiddelde opp: 170 m²"
@@ -41,20 +41,20 @@ Op onze type 3 percelen kan een caravan tot 12 meter staan. Deze ruime percelen 
 - onderhoud gras door Veld & Duin
 
 
-## Prijzen 2026
+## Prijzen 2027
 
 TYPE 3                |PRIJS           |
 :--------------------:|:--------------:|
-standplaatsvergoeding | € 3307
-gemeentetaks          | € 574,56
-huisvuilbijdrage<br>incl 25 zakken<br> | € 132
+standplaatsvergoeding | € 3410
+gemeentetaks          | € 591,36
+huisvuilbijdrage<br>incl 25 zakken<br> | € 135
 [brandverzekering][pdf_brandverzekering.nl]     |afhankelijk van <br>waarde caravan
 
 VERBRUIK ⑴           |PRIJS          |
 :--------------------:|:-------------:|
-elektriciteit         | € 0,73 / kW        
-water                 | € 9,50 / m³  
-gas                   | € 9,82 / m³       
-tellervergoeding      | € 30,64 / teller
+elektriciteit         | € 0,72 / kW        
+water                 | € 10,00 / m³  
+gas                   | € 9,50 / m³       
+tellervergoeding      | € 30 / teller
 
 ⑴ prijs onder voorbehoud van wijzigende energietarieven

@@ -5,7 +5,7 @@ description: geräumige und renovierte Stellplätze
 preview:
     title: Typ 2
     button:
-        price: 2874
+        price: 2960
         for: pro Jahr
     list:
         - "Durchschnittl. Fläche: 120 m²"
@@ -47,20 +47,20 @@ Ein festes Zuhause an der Küste, in das man immer wieder zurückkehrt, wer trä
 - Graspflege von Veld & Duin
 
 
-## Preise 2026
+## Preise 2027
 
 TYP 2                                          |PREIS                               |
 :---------------------------------------------:|:----------------------------------:|
-Stellplatzkosten                               | € 2874
-Gemeindesteuer                                 | € 574,56
-Hausmüllgebühr<br>inkl 25 Müllsäcke<br>        | € 132
+Stellplatzkosten                               | € 2960
+Gemeindesteuer                                 | € 591,36
+Hausmüllgebühr<br>inkl 25 Müllsäcke<br>        | € 135
  [Brandversicherung][pdf_brandverzekering.de]  | abhängig vom <br>Wert des Wohnwagens / Chalets
 
 VERBRAUCH ⑴           |PREIS          |
 :--------------------:|:-------------:|
-Strom                 | € 0,73 / Kw        
-Wasser                | € 9,50 / m³
-Gas                   | € 9,82 / m³
-Zähler                | € 30,64 / Zähler
+Strom                 | € 0,72 / Kw        
+Wasser                | € 10,00 / m³
+Gas                   | € 9,50 / m³
+Zähler                | € 30 / Zähler
 
 ⑴ Preis vorbehaltlich Änderungen der Energiepreise

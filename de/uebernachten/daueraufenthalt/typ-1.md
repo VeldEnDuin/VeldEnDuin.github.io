@@ -5,7 +5,7 @@ description: schöne Grundstücke bis 80 m²
 preview:
     title: Typ 1
     button:
-        price: 2578
+        price: 2600
         for: pro Jahr
     list:
         - "Durchschnittl. Fläche: 80 m²"
@@ -35,19 +35,19 @@ Diese Plätze haben eine etwas kleinere Fläche, bieten aber ebenso gut im Handu
 - Graspflege von Veld & Duin
 
 
-## Preise 2026
+## Preise 2027
 
 TYP 1                                          |PREIS                               |
 :---------------------------------------------:|:----------------------------------:|
-Stellplatzkosten                               | € 2578    
-Gemeindesteuer                                 | € 574,56
-Hausmüllgebühr<br>inkl 25 Müllsäcke<br>        | € 132
+Stellplatzkosten                               | € 2600    
+Gemeindesteuer                                 | € 591,36
+Hausmüllgebühr<br>inkl 25 Müllsäcke<br>        | € 135
  [Brandversicherung][pdf_brandverzekering.de]   | abhängig vom <br>Wert des Wohnwagens
 
 VERBRAUCH ⑴           |PREIS          |
 :--------------------:|:-------------:|
-Strom                 | € 0,73 / kW
-Pauschal Wasser       | € 116
-Zähler                | € 30,64  
+Strom                 | € 0,72 / kW
+Pauschal Wasser       | € 120
+Zähler                | € 30  
 
 ⑴ Preis vorbehaltlich Änderungen der Energiepreise

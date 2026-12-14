@@ -20,11 +20,11 @@ icon: info-sign
 
 DIVERS                  |PRIX         
 :----------------------:|:---------------
-service d'hiver         |€ 65
-carte barrière          |€ 105,66 (unique)           
+service d'hiver         |€ 70
+carte barrière          |€ 110 (unique)           
 parking 2ème voiture    |€ 4 / jour entamé  
-2ème parking            |€ 125 / jaar       
-Coût de loyer ⑴        |€ 11,62 / nuit / logement <br> € 25,35 / réservation
+2ème parking            |€ 125 / an       
+Coût de loyer ⑴        |€ 12 / nuit / logement <br> € 25 / réservation
 
 
 ⑴ **Coût de loyer**<br> Les (petits-)enfants et les (grands-)parents du propriétaire peuvent loger gratuitement. Les autres personnes ou locataires qui passent la nuit sur place doivent être régistrés et payer le coût de loyer.

@@ -5,7 +5,7 @@ description: belles parcelles jusqu'à 80 m²
 preview:
     title: Type 1
     button:
-        price: 2578
+        price: 2600
         for: par an
     list:
         - "surface moyenne : 80 m²"
@@ -35,19 +35,19 @@ Ces emplacements sont un peu plus petits mais vous vous y sentirez immédiatemen
 - entretien du gazon par Veld & Duin
 
 
-## Prix 2026
+## Prix 2027
 
 TYPE 1                                         |PRIX                               |
 :---------------------------------------------:|:----------------------------------:|
-indemnité de résidence par an                  | € 2578     
-taxe communale                                 | € 574,56
-déchets ménagers<br>incl 25 sacs poubelles<br> | € 132
+indemnité de résidence par an                  | € 2600     
+taxe communale                                 | € 591,36
+déchets ménagers<br>incl 25 sacs poubelles<br> | € 135
  [assurance incendie][pdf_brandverzekering.fr]    | selon la<br>valeur de la caravane
 
 CONSOMMATION ⑴           |PRIX          |
 :--------------------:|:-------------:|
-électricité           | € 0,73 / kW        
-forfait eau           | € 116
-compteur              | € 30,64
+électricité           | € 0,72 / kW        
+forfait eau           | € 120
+compteur              | € 30
 
 ⑴ prix sous réserve de modifications des prix de l’énergie

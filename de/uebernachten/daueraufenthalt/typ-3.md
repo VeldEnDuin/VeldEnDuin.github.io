@@ -5,7 +5,7 @@ description: Parzellen, auf denen Wohnwagen bis zu 12 Meter stehen können
 preview:
     title: Typ 3
     button:
-        price: 3307
+        price: 3410
         for: pro Jahr
     list:
         - "Durchschnittl. Fläche: 170 m²"
@@ -40,20 +40,20 @@ Auf unseren Parzellen vom Typ 3 kann ein Wohnwagen bis zu 12 Metern aufgestellt 
 - Graspflege von Veld & Duin
 
 
-## Preise 2026
+## Preise 2027
 
 TYP 3                                          |PREIS                               |
 :---------------------------------------------:|:----------------------------------:|
-Stellplatzkosten                               | € 3307
-Gemeindesteuer                                 | € 574,56
-Hausmüllgebühr<br>inkl 25 Müllsäcke<br>        | € 132
+Stellplatzkosten                               | € 3410
+Gemeindesteuer                                 | € 591,36
+Hausmüllgebühr<br>inkl 25 Müllsäcke<br>        | € 135
  [Brandversicherung][pdf_brandverzekering.de]   | abhängig vom <br>Wert des Wohnwagens
 
 VERBRAUCH ⑴           |PREIS          |
 :--------------------:|:-------------:|
-Strom                 | € 0,73 / Kw        
-Wasser                | € 9,50 / m³
-Gas                   | € 9,82 / m³
-Zähler                | € 30,64 / Zähler
+Strom                 | € 0,72 / Kw        
+Wasser                | € 10,00 / m³
+Gas                   | € 9,50 / m³
+Zähler                | € 30 / Zähler
 
 ⑴ Preis vorbehaltlich Änderungen der Energiepreise

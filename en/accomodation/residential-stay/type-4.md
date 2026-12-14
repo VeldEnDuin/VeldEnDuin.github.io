@@ -5,7 +5,7 @@ description: extra spacious plots located around a wadi
 preview:
     title: Type 4
     button:
-        price: 3857
+        price: 3975
         for: per year
     list:
         - "average surface: 190 m²"
@@ -41,20 +41,20 @@ Would you like a big plot overlooking the wadi? Choose one of our luxurious plac
 - grass maintenance by Veld & Duin
 
 
-## Prices 2026
+## Prices 2027
 
 TYPE 4                |PRICE           |
 :--------------------:|:--------------:|
-stand price per year  | € 3857         
-municipal taxes       | € 574,56
-contribution for household refuse<br>incl. 25 bags<br> | € 132
+stand price per year  | € 3975         
+municipal taxes       | € 591,36
+contribution for household refuse<br>incl. 25 bags<br> | € 135
 [fire insurance][pdf_brandverzekering.en]     |depending on <br>the worth of the caravan
 
 CONSUMPTION ⑴        |PRICE          |
 :--------------------:|:-------------:|
-electricity           | € 0,73 / kW        
-water                 | € 9,50 / m³  
-gas                   | € 9,82 / m³       
-counter               | € 30,64 / counter
+electricity           | € 0,72 / kW        
+water                 | € 10,00 / m³  
+gas                   | € 9,50 / m³       
+counter               | € 30 / counter
 
 ⑴ price subject to changing energy charges

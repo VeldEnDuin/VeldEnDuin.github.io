@@ -34,7 +34,7 @@ Reservieren Sie bitte an der Rezeption.
 
 | Konzept                | Preis |
 |-------------------------|:-----:|
-| Jahresplatz Fahrradunterstand |€ 60 / Rad   |
+| Jahresplatz Fahrradunterstand |€ 65 / Rad   |
 | Platz Mieter/Kurzzeitcamper | € 2 / Nacht - Kaution Schlüssel € 25 |
 
 
