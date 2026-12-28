@@ -1,7 +1,7 @@
 ---
 layout: page
 title: eigen stekje aan zee
-description: nog 1 ruim perceel vrij
+description: nog 3 ruime percelen vrij
 
 preview:
     title: eigen stekje aan zee
@@ -25,5 +25,7 @@ insert:
 
 Volgende mooie en ruime percelen zijn momenteel nog beschikbaar, steeds welkom om een kijkje te komen nemen:
 
-- perceel C28 - [type 2][type_2.nl] - caravan tot max 8m50
+- perceel C21 - [prijstype 2][type_2.nl] - caravan tot max 8m
+- perceel C35 - [prijstype 2][type_2.nl] - caravan tot max 9m
+- perceel F5 - [prijstype 4][type_4.nl] - caravan tot max 11m50
 - voor nieuwe caravans werken we samen met [Decopa](https://www.decopa.be/) en [Caravancentrum Roels](https://www.caravancentrumroels.be/)

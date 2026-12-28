@@ -1,7 +1,7 @@
 ---
 layout: page
 title: eigener Platz am Meer
-description: 1 geräumige Parzelle frei
+description: 3 geräumige Parzellen frei
 
 preview:
     title: eigener Platz am Meer
@@ -27,6 +27,8 @@ insert:
 
 Folgende schöne Grundstücke sind derzeit noch verfügbar, Sie können gerne vorbeikommen zu schauen:
 
-- Parzelle C28 - [type 2][type_2.de] - Wohnwagen bis maximal 8m50
+- Parzelle C21 - [Preistyp 2][type_2.de] - Wohnwagen bis maximal 8m
+- Parzelle C35 - [Preistyp 2][type_2.de] - Wohnwagen bis maximal 9m
+- Parzelle F5 - [Preistyp 4][type_4.de] - Wohnwagen bis maximal 11m50
 - Für neue Caravans arbeiten wir mit [Decopa](https://www.decopa.be/) und [Caravancentrum Roels](https://www.caravancentrumroels.be/
 )

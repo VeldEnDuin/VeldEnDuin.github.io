@@ -619,3 +619,33 @@ items:
       en: "Our wadi and the area around it has been completely renewed,the perfect reason to celebrate with a fantastic party!"
     images:
       - /img/tijdslijn/2024/wadi.jpg
+
+  - date: 2025-12-01
+    label: 2025 - 2026
+    title:
+      nl: "Ontharding parkeerplaatsen"
+      fr: "Végétalisation des places de stationnement"
+      de: "Entsiegelung von Parkplätzen"
+      en: "Greening of parking spaces"
+    description:
+      nl: "Meer dan 50 parkeerplaatsen werden onthard. Het resultaat is veel extra groen met een mooie beplantingszone errond."
+      fr: "Plus de 50 places de stationnement ont été végétalisées. Le résultat : beaucoup plus d’espaces verts, entourés d’une belle zone de plantation."
+      de: "Mehr als 50 Parkplätze wurden entsiegelt. Das Ergebnis ist viel zusätzliches Grün mit einer schönen Bepflanzungszone rundherum."
+      en: "More than 50 parking spaces have been depaved. The result is plenty of extra greenery surrounded by an attractive planting zone."
+    images:
+      - /img/tijdslijn/2025-2026/grasparking1.jpg
+
+  - date: 2026-03-01
+    label: 2026
+    title:
+      nl: "Aanplant bomen"
+      fr: "Plantation d'arbres"
+      de: "Baumpflanzung"
+      en: "Tree planting"
+    description:
+      nl: "De aanplant van 30 jonge bomen maakt Veld & Duin nog groener."
+      fr: "La plantation de 30 jeunes arbres rend Veld & Duin encore plus vert."
+      de: "Die Pflanzung von 30 jungen Bäumen macht Veld & Duin noch grüner."
+      en: "Planting 30 young trees makes Veld & Duin even greener."
+    images:
+      - /img/tijdslijn/2026/2026-bomen-planten.jpg

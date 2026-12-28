@@ -1,7 +1,7 @@
 ---
 layout: page
 title: propre place par la mer
-description: 1 grand emplacement libre
+description: 3 grands emplacements libres
 
 preview:
     title: propre place par la mer
@@ -25,5 +25,7 @@ insert:
 
 Les belles et spacieuses parcelles suivantes sont actuellement encore disponibles, vous êtes la bienvenue pour venir visiter:
 
-- parcelle C28 - [type 2][type_2.fr] - caravane jusqu’à max 8m50
+- parcelle C21 - [tarif type 2][type_2.fr] - caravane jusqu’à max 8m
+- parcelle C35 - [tarif type 2][type_2.fr] - caravane jusqu’à max 9m
+- parcelle F5 - [tarif type 4][type_4.fr] - caravane jusqu’à max 11m50
 - pour les nouvelles caravanes, nous travaillons avec [Decopa](https://fr.decopa.be/) et [Caravancentrum Roels](https://www.caravancentrumroels.be/?lang=fr)
