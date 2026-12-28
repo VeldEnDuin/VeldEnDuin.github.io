@@ -13,6 +13,8 @@ redcarpet:
 highlighter: rouge
 exclude:
   [
+    "AGENTS.md",
+    ".agents",
     "rundev.sh",
     "install.txt",
     "TODO.md",
