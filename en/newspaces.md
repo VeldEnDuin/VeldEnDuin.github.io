@@ -1,7 +1,7 @@
 ---
 layout: page
 title: own place by the sea
-description: 1 spacious plot free
+description: 3 spacious plots free
 
 preview:
     title: own place by the sea
@@ -27,6 +27,8 @@ insert:
 
 Following beautiful and spacious plots are currently still available, so come and have a look:
 
-- plot C28 - [type 2][type_2.en] - caravan up to 8,5 meter
+- plot C21 - [price type 2][type_2.en] - caravan up to 8 meter
+- plot C35 - [price type 2][type_2.en] - caravan up to 9 meter
+- plot F5 - [price type 4][type_4.en] - caravan up to 11,5 meter
 - for new caravans we work together with [Decopa](https://www.decopa.be/) and [Caravancentrum Roels](https://www.caravancentrumroels.be/
 )
