@@ -27,12 +27,12 @@ remove:
 ---
 {% include links.md %}
 
-## Animations Veld & Duin 2026
+## Animations Veld & Duin 2027
 
 
-| 5/4  | **Jeux de Pâques**<br>11u <br>terrain de jeux  |
+| 28/3 | **Jeux de Pâques**<br>11u <br>terrain de jeux  |
 
-Nous nous préparons toujours à offrir des divertissements amusants au cours de l'été 2026 également.
+Nous nous préparons toujours à offrir des divertissements amusants au cours de l'été 2027 également.
 
 Nous aimons rester à petite échelle et chercher un bon mélange d'activités pour fasciner les jeunes et les moins jeunes.
 
