@@ -3,8 +3,8 @@ name: te-koop-caravans
 description: >-
   Workflow en instructies voor het toevoegen, wijzigen of verwijderen van te koop staande
   caravans en chalets op de website van Veld & Duin. Gebruik deze skill wanneer er een
-  verkoopupdate is, een nieuwe caravanfiche (PDF) en/of foto-archief (ZIP) wordt aangeleverd,
-  of wanneer een verkochte caravan uit de verkoop moet worden gehaald.
+  verkoopupdate is via Google Drive / Google Sheets (of met een PDF-fiche en/of foto-archief
+  als alternatief), of wanneer een verkochte caravan uit de verkoop moet worden gehaald.
 ---
 
 # Workflow: Caravans & Chalets Te Koop
@@ -15,7 +15,34 @@ Deze workflow beschrijft hoe een verkoopitem (caravan of chalet) wordt gepublice
 
 ## 1. Benodigde Invoer
 
-Typisch wordt een verkoop aangeleverd via twee bestanden in de hoofdmap van het project:
+### Primair: rechtstreeks via Google Drive & Google Sheets (PDF/ZIP overslaan)
+
+De verkoopvoorbereiding staat in een gedeelde Google Drive-map **`Te koop - website`**. Als de `gdrive`- en `gsheets`-plugins beschikbaar zijn, lees de gegevens en foto's dan rechtstreeks daaruit — exporteren naar PDF of ZIP is niet nodig.
+
+> **Privacyregel (belangrijk):** Sla **nooit** Google Drive-links, map-ID's of spreadsheet-ID's op in deze publieke repository. Zoek de map bij gebruik op via naam of vraag de gebruiker om de Drive-link als die niet direct gevonden wordt.
+
+Stappen om de invoer op te halen:
+
+1. **Zoek de map `Te koop - website` op** via `gdrive`:
+   ```bash
+   gdrive readonly search --name-contains "Te koop - website" --json
+   ```
+   *(Wordt de map niet gevonden of is er geen toegang? Vraag de gebruiker dan om de Drive-link in de chat te delen.)*
+2. **Lees het rekenblad `te koop-website`:**
+   - Het rekenblad bevat één tabblad per eenheid (bijv. `G18`, `B53`).
+   - Vraag de lijst van tabbladen op met `gsheets readonly list-sheets <SHEET_ID>`.
+   - Lees het tabblad van de gewenste eenheid met `gsheets readonly read <SHEET_ID> '<TAB>!A1:J40'`.
+   - Elk tabblad bevat de `NL`-, `FR`- en `DE`-kolommen voor de titel, preview-lijst (prijs, type, beschikbaarheid) en de volledige infofiche.
+3. **Zoek de fotomap van de eenheid naast het rekenblad:**
+   - Liste de inhoud van de map `Te koop - website` met `gdrive readonly ls <ROOT_FOLDER_ID> --json`.
+   - **Let op:** De mapnaam kan een spatie bevatten (bijv. `B 53` tegenover tabblad `B53`).
+4. **Korte kwaliteitscheck op de gegevens uit het rekenblad:**
+   - Vervang eventuele regeleindes binnen cellen door een spatie zodat elke rij van de Markdown-tabel op één regel blijft.
+   - Controleer of het jaartal bij `Standplaatsvergoeding` actueel is (bij gekopieerde tabbladen staat soms nog een vorig jaar; stem bij twijfel kort af met de gebruiker).
+
+### Alternatief (fallback): lokale PDF-fiche en ZIP-archief
+
+Wanneer Google Drive niet beschikbaar is of bestanden los in de hoofdmap van het project worden aangeleverd:
 1. **PDF infofiche**: Bevat de specificaties in drie talen (NL, FR, DE), previewtitels, prijzen, beschikbaarheid en eventuele instructies (zoals *"A21 weghalen website!"*).
 2. **ZIP foto-archief**: Bevat de foto's (meestal 7 à 9 stuks, genummerd van `01-..` tot `08-..`).
 
@@ -26,16 +53,31 @@ Typisch wordt een verkoop aangeleverd via twee bestanden in de hoofdmap van het 
 1. **Doelmap aanmaken**:
    `img/overnachten/te-koop/<ID>/` (bijvoorbeeld `img/overnachten/te-koop/D22/`).
 
-2. **Foto's verwerken & optimaliseren**:
-   Gebruik bij voorkeur de centrale skill `beeld-voorbereiden` (`scripts/prep_images.py`). Dat herschaalt foto's automatisch naar **max. 1920px** (JPG kwaliteit ~85%), past de juiste draairichting (EXIF) toe en verwijdert GPS-/camera-metadata:
+2. **Foto's ophalen (bij gebruik van Google Drive)**:
+   Download de foto's van de eenheid naar een tijdelijke map buiten de repository:
+   ```bash
+   mkdir -p /tmp/te-koop-<ID>
+   gdrive readonly ls <UNIT_FOLDER_ID> --json
+   gdrive readonly download <FILE_ID> --out /tmp/te-koop-<ID>/<BESTANDSNAAM>
+   ```
+   *(Originele Drive-foto's kunnen erg groot zijn — soms meer dan 10 MB — en gemengde `.jpg`/`.jpeg`-extensies hebben. Verwerk ze daarom altijd via stap 3.)*
+
+3. **Foto's verwerken & optimaliseren**:
+   Gebruik altijd de centrale skill `beeld-voorbereiden` (`scripts/prep_images.py`). Dat herschaalt foto's automatisch naar **max. 1920px** (JPG kwaliteit ~85%), past de juiste draairichting (EXIF) toe en verwijdert GPS-/camera-metadata:
 
    ```bash
+   # Vanuit de tijdelijke Google Drive-map:
+   python3 .agents/skills/beeld-voorbereiden/scripts/prep_images.py /tmp/te-koop-<ID> --out img/overnachten/te-koop/<ID> --keep-names
+
+   # Of bij fallback met een lokaal ZIP-archief:
    python3 .agents/skills/beeld-voorbereiden/scripts/prep_images.py <ZIPFILE> --out img/overnachten/te-koop/<ID> --keep-names
    ```
 
-   *(Verwijder `--keep-names` als de bestandsnamen uit de zip spaties of accenten bevatten — het script schoont ze dan automatisch op.)*
+   *(Verwijder `--keep-names` als de bestandsnamen spaties of accenten bevatten — het script schoont ze dan automatisch op.)*
 
    **Let op voor `images[0]`:** De eerste foto in de `images:`-lijst wordt automatisch gebruikt als achtergrondfoto van de tegel op de overzichtspagina "Te Koop" én als voorbeeldbeeld bij delen op Facebook/WhatsApp.
+
+   Ruim de tijdelijke map `/tmp/te-koop-<ID>` nadien weer op (`rm -rf /tmp/te-koop-<ID>`).
 
 ---
 
@@ -48,8 +90,8 @@ Maak drie markdown-bestanden aan:
 
 
 
-Het type is trouwens niet altijd caravan -- dat zal duidelijk zijn in de pdf.
-Soms heet het bestand dus `challet<ID>.md`
+Het type is trouwens niet altijd caravan -- dat staat duidelijk in het tabblad van het rekenblad (of in de pdf).
+Soms heet het bestand dus `chalet<ID>.md`.
 
 ### Structuur van de bestanden:
 
@@ -186,7 +228,7 @@ Als er geen caravans meer te koop staan:
 ## 6. Opruimen, Valideren & Lokaal Nakijken
 
 1. **Opruimen**:
-   Verwijder de tijdelijke `.zip` en `.pdf` bestanden uit de root (deze horen niet in Git).
+   Verwijder de tijdelijke map `/tmp/te-koop-<ID>` en eventuele tijdelijke `.zip` of `.pdf` bestanden uit de root (deze horen niet in Git).
 2. **Lokaal nakijken (clean rebuild verplicht!)**:
    Gebruik de skill `lokaal-nakijken` en voer **`./rundev.sh clean`** uit (omdat de overzichtspagina's de prelude van de caravan en `_data/menu.yml` / `_data/linkcode.yml` inlezen).
    Geef de gebruiker directe links om te controleren:
