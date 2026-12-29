@@ -42,4 +42,4 @@ You can let your dog out in Paelsteenveld Park opposite the campsite or on the b
 
 ## Beach
 
-Dogs are welcome on the beach of Bredene. Depending on the period, time of day and location, [different rules](https://www.bredene.be/en/node/914) apply.
+Dogs are welcome on the beach of Bredene. Depending on the period, time of day and location, different rules apply. You can find all the details on the website of [Bredene](https://www.bredene.be/en/node/914).

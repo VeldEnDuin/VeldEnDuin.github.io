@@ -42,4 +42,4 @@ Vous pouvez promener votre chien dans le parc Paelsteenveld en face du camping o
 
 ## Plage
 
-Les chiens sont les bienvenus sur la plage de Bredene. Selon la période, l’heure et le lieu, [d’autres règles](https://www.bredene.be/fr/node/914) s’appliquent.
+Les chiens sont les bienvenus sur la plage de Bredene. Selon la période, l’heure et le lieu, d’autres règles s’appliquent. Vous trouverez tous les détails sur le site web de [Bredene](https://www.bredene.be/fr/node/914).

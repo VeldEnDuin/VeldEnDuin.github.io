@@ -39,5 +39,5 @@ De hond uitlaten kan in het tegenoverliggende park Paelsteenveld of op het stran
 
 ## Strand
 
-Honden zijn welkom op het strand van Bredene. Afhankelijk van de periode, het uur en de locatie gelden [andere regels](https://www.bredene.be/nl/wat-je-moet-weten/strandinfo/honden-op-het-strand).
+Honden zijn welkom op het strand van Bredene. Afhankelijk van de periode, het uur en de locatie gelden andere regels. Alle details vind je op de website van [Bredene](https://www.bredene.be/nl/wat-je-moet-weten/strandinfo/honden-op-het-strand).
 

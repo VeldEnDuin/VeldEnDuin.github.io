@@ -42,4 +42,4 @@ Ein Hund kann im gegenüberliegenden Paelsteenveld-Park oder am Strand ausgefüh
 
 ## Strand
 
-Hunde sind am Strand von Bredene willkommen. Je nach Zeitraum, Uhrzeit und Standort gelten [andere Regeln](https://www.bredene.be/de/node/914).
+Hunde sind am Strand von Bredene willkommen. Je nach Zeitraum, Uhrzeit und Standort gelten andere Regeln. Alle Details finden Sie auf der Website von [Bredene](https://www.bredene.be/de/node/914).
