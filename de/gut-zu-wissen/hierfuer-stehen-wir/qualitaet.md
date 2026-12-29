@@ -1,6 +1,6 @@
 ---
 title: Qualität
-description: wir haben das Westtoer Q-Label bereits viermal hintereinander erhalten
+description: wir haben das Westtoer Q-Label erhalten
 layout: page
 images:
     - /img/hierstaanwevoor/kwaliteit/kwaliteit-01.jpg

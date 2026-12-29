@@ -15,6 +15,6 @@ icon: info-sign
 - Anreise ab 14 Uhr
 - Abreise bis 11 Uhr
 
-Möchten Sie außerhalb der Öffnungszeiten der Rezeption anreisen? Das ist möglich, aber teilen Sie es uns bitte vorher mit, damit wir eine Uhrzeit vereinbaren können.
+Möchten Sie außerhalb der Öffnungszeiten der Rezeption anreisen? Teilen Sie uns dies bitte vorab mit; nach der vollständigen Zahlung senden wir Ihnen die Infos für den Self-Check-in zu.
 
 {% include de/praktischeinfos-reuse.md %}

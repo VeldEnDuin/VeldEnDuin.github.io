@@ -15,6 +15,6 @@ icon: info-sign
 - arrival: as from 14 hrs
 - departure: before 11 hrs
 
-Do you want to check in after opening hours? No problem, but give us a call before you leave.
+Do you want to check in after opening hours? Please let us know in advance; after full payment, we will send you the details for self check-in.
 
 {% include en/usefulinfo-reuse.md %}
