@@ -40,10 +40,6 @@ You are responsible for your dog. Please read the following very carefully:
 
 You can let your dog out in Paelsteenveld Park opposite the campsite or on the beach.
 
-### Beach
+## Beach
 
-- 15/10 - 15/03: dogs can run around freely on the beach and in the sea
-- 15/03 - 30/06 & 01/09 - 15/10: dogs are allowed on the beach but must be kept on leash
-- 1/7 - 31/8: dogs are not allowed on the beach between 10.30 hrs and 18.30 hrs. Exceptions to the rule:    
-    - beach areas beyond the beach post 1 (Twinsclub) as far as the border with Oostende
-    - beach area between beach post 6 and the nudists’ beach
+Dogs are welcome on the beach of Bredene. Depending on the period, time of day and location, [different rules](https://www.bredene.be/en/node/914) apply.

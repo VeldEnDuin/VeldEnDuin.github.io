@@ -16,7 +16,7 @@ icon: info-sign
 - aankomst: vanaf 14u
 - vertrek: voor 10u
 
-Wenst u buiten de openingsuren van de receptie aan te komen? Dat kan, maar geef dan een seintje vooraf zodat we een tijd kunnen afspreken.
+Wenst u buiten de openingsuren van de receptie aan te komen? Laat dit vooraf even weten, na de volledige betaling bezorgen we dan de info voor de self check-in.
 
 {% include nl/praktische-info-reuse.md %}
 

@@ -24,5 +24,5 @@ class:
 
 ## Welcome!
 
-As a family business, Veld & Duin has guaranteed a hospitable welcome for more than 55 years at our green, well-kept and contemporary campsite within walking distance of the sea.
+As a family business, Veld & Duin has guaranteed a hospitable welcome for no less than 60 years at our green, well-kept and contemporary campsite within walking distance of the sea.
 Bredene knows how to charm every nature lover with its beautiful dune belt and is the ideal base for trips to other coastal towns, Bruges and the surrounding polder.

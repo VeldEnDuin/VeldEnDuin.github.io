@@ -27,7 +27,7 @@ tile-background-size: contain
 
 The [Q-label][q-label.en] stands for Quality Service among the tourism enterpreneurs along the Flemish coast.  The quality process consists of training sessions and personal coaching. The Q-label is valid for three years.
 
-We took our chance in 2011 because we wanted to continue to invest in the services we offer. Veld & Duin received the label in June 2011. In 2014, 2017 and 2019 a new screening was done and each time we got a renewal.
+We took our chance in 2011 because we wanted to continue to invest in the services we offer. Veld & Duin received the label in June 2011. This label has been continuously renewed in the years since.
 
 The different steps to obtain the Q-label are:
 

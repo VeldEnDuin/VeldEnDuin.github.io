@@ -24,5 +24,5 @@ class:
 
 ## Welkom!
 
-Als familiebedrijf staat Veld & Duin al meer dan 55 jaar garant voor een gastvrij onthaal op onze groene, verzorgde en eigentijdse camping op wandelafstand van de zee.
+Als familiebedrijf staat Veld & Duin maar liefst al 60 jaar garant voor een gastvrij onthaal op onze groene, verzorgde en eigentijdse camping op wandelafstand van de zee.
 Bredene weet met z’n mooie duinengordel elke natuurliefhebber te bekoren en is de ideale uitvalsbasis voor uitstapjes naar andere kustplaatsen, Brugge en de omliggende polder.

@@ -15,7 +15,7 @@ icon: info-sign
 - arrivée: dès 14 h
 - départ: avant 10 h
 
-Si vous souhaitez arriver en dehors des heures d’ouverture de la réception, veuillez nous prévenir afin que nous fixions un rendez-vous.
+Vous souhaitez arriver en dehors des heures d’ouverture de la réception ? Faites-le-nous savoir à l’avance ; après le paiement complet, nous vous transmettrons les informations pour le self check-in.
 
 {% include fr/infos-pratiques-reuse.md %}
 

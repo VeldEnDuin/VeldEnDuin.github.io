@@ -27,7 +27,7 @@ tile-background-size: contain
 
 Das [Q-Zeichen][q-label.de] steht für Quality Service bei den Tourismusunternehmen an der flämischen Küste. Das Qualitätsprojekt besteht aus einer Ausbildung und einer individuellen Begleitung. Das Zeichen ist drei Jahre gültig.
 
- Ab 2011 konnten sich auch Campingplätze beteiligen. Wir haben diese Chance sofort ergriffen, weil wir gern dauerhaft in unsere Qualität investieren. Im Juni 2011 durfte Veld & Duin das Zeichen in Empfang nehmen und 2014, 2017 und 2019 erhielten wir – nach einer erneuten Überprüfung – jedesmal eine Verlängerung des Q-Zeichens.  
+ Ab 2011 konnten sich auch Campingplätze beteiligen. Wir haben diese Chance sofort ergriffen, weil wir gern dauerhaft in unsere Qualität investieren. Im Juni 2011 durfte Veld & Duin das Zeichen erstmals in Empfang nehmen. Dieses Label wurde in den darauffolgenden Jahren stets erneuert.  
 
 Um dieses Label zu erhalten, mussten wir die folgenden Schritte erfolgreich durchlaufen:
 

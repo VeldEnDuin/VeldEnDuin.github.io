@@ -5,7 +5,6 @@ description: les meilleurs spots de Veld & Duin
 picto:  /img/svg/voorzieningen/hotspots.svg
 
 images:
-    - /img/voorzieningen/hotspots/hotspot-01.jpg
     - /img/voorzieningen/hotspots/hotspot-02.jpg
     - /img/voorzieningen/hotspots/hotspot-03.jpg
     - /img/voorzieningen/hotspots/hotspot-04.jpg
@@ -27,9 +26,6 @@ remove:
 
 Il y a un certain nombre d'endroits sur Veld & Duin qui nous sont très chers et dont nous sommes très fiers. Parce qu'ils sont très spéciaux, qu'ils ont de beaux souvenirs ou simplement beaux à regarder.
 Ci-dessous nos favoris, mais assurez-vous de rechercher votre endroit préféré.
-
-## CARAVANE À L'ENVERS
-Cette attraction incontournable à l'entrée est un joli rappel de l'exposition que nous avons organisée pour notre 50e anniversaire. Curieux de l'histoire? Venez, nous sommes heureux de vous dire.
 
 ## LES PLONGEURS ET LE SAUVEUR
 Deux œuvres d'art réalisées par Sylvie Crutelle et Peter De Blieck.

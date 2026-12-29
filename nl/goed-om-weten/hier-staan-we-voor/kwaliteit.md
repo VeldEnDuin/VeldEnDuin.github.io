@@ -28,7 +28,7 @@ tile-background-size: contain
 
 Het [Q-label][q-label.nl] staat voor Quality Service bij de toeristische ondernemers aan de Vlaamse Kust.  Het kwaliteitstraject bestaat uit een opleiding en individuele begeleiding en het label is geldig voor 3 jaar.
 
-Vanaf 2011 konden ook campings hieraan deelnemen. We hebben deze kans meteen gegrepen omdat we graag blijvend investeren in onze kwaliteit. In juni 2011 mocht Veld & Duin voor het eerst dit kwaliteitslabel in ontvangst nemen. In 2014, 2017 en 2019 volgde een nieuwe doorlichting waarna we telkens de verlenging toegekend kregen.  
+Vanaf 2011 konden ook campings hieraan deelnemen. We hebben deze kans meteen gegrepen omdat we graag blijvend investeren in onze kwaliteit. In juni 2011 mocht Veld & Duin voor het eerst dit kwaliteitslabel in ontvangst nemen. Dit label werd de jaren erna steeds vernieuwd.  
 
 Om dit label te behalen, moesten we volgende stappen succesvol doorlopen:
 

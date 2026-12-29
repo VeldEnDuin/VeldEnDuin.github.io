@@ -40,10 +40,6 @@ Hundebesitzer sind immer für ihren Hund haftbar. Hier ein paar Spielregeln, die
 
 Ein Hund kann im gegenüberliegenden Paelsteenveld-Park oder am Strand ausgeführt werden.
 
-### Strand
+## Strand
 
-- 15.10. bis 15.03.: Hunde dürfen am Strand und im Wasser frei herumtollen.
-- 15.03. bis 30.06. & 01.09. bis 15.10.: Hunde sind erlaubt aber müssen angeleint sein.
-- 1.7. bis 31.8.: Hunde sind zwischen 10:30 und 18:30 Uhr am Strand nicht zugelassen. Ausnahmen:    
-    - Strandbereiche nach Strandposten 1 (Twinsclub) bis zur Grenze von Ostende
-    - Bereich zwischen Strandposten 6 und dem Nacktbadestrand
+Hunde sind am Strand von Bredene willkommen. Je nach Zeitraum, Uhrzeit und Standort gelten [andere Regeln](https://www.bredene.be/de/node/914).
